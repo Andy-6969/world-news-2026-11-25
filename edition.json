@@ -1,0 +1,187 @@
+{
+  "leads": [
+    {
+      "label": "WASHINGTON / TRADE",
+      "status": "PROPOSED",
+      "number": "14 economies",
+      "title": "The U.S. tariff plan",
+      "deck": ["China, the EU and 12 others face", "proposed Section 301 duties."],
+      "source": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+    },
+    {
+      "label": "SEOUL / MARKETS",
+      "status": "MARKET CLOSE",
+      "number": "KOSPI −6.2%",
+      "title": "Asia’s chip selloff",
+      "deck": ["AI doubts drag down Samsung", "and SK Hynix as a rally unravels."],
+      "source": "https://mobil.aa.com.tr/en/economy/asian-chip-stocks-plunge-as-nvidia-led-rally-fades/4136929"
+    },
+    {
+      "label": "JIUQUAN / SPACE",
+      "status": "CONFIRMED",
+      "number": "First for Pakistan",
+      "title": "Pakistan in orbit",
+      "deck": ["Muhammad Zeeshan Ali reaches", "Tiangong aboard Shenzhou‑24."],
+      "source": "https://en.cmse.gov.cn/missions/shenzhou24/",
+      "reporting": "https://apnews.com/article/543306bfe17419395d10fae107500564"
+    }
+  ],
+  "timeline": [
+    ["00:18", "Shenzhou lifts off"],
+    ["00:30", "Australia CPI"],
+    ["03:56", "Shenzhou docks"],
+    ["06:30", "Seoul closes"],
+    ["13:30", "U.S. GDP + PCE"]
+  ],
+  "dispatches": [
+    {
+      "label": "UKRAINE / POWER",
+      "icon": "power",
+      "title": "Five regions lose power",
+      "deck": "Russian strikes hit the grid.",
+      "source": "https://new.streetinsider.com/Reuters/Russian%2Battack%2Bdamages%2BUkraine%27s%2Benergy%2Band%2Bgas%2Bsites%2C%2Bcuts%2Bpower%2Bin%2Bfive%2Bregions/27398674.html"
+    },
+    {
+      "label": "GAZA CITY / CONFLICT",
+      "icon": "city",
+      "title": "Hamas official killed",
+      "deck": "Israeli strike also kills family.",
+      "source": "https://apnews.com/article/6995de4ee91278459742a359eeb7439e"
+    },
+    {
+      "label": "WEST JAVA / RESCUE",
+      "icon": "mine",
+      "title": "Flood traps gold miners",
+      "deck": "17 feared trapped in Bogor.",
+      "source": "https://apnews.com/article/f2dd241835ed9a3c2832a5b56fe00c89"
+    },
+    {
+      "label": "GIZA / DISASTER",
+      "icon": "tanker",
+      "title": "Tanker fire kills 31+",
+      "deck": "Fuel truck crashes near Cairo.",
+      "source": "https://apnews.com/article/89e4cd3d3d53016c9c35440b57c5ea1e"
+    },
+    {
+      "label": "DHAKA / LABOUR",
+      "icon": "shirt",
+      "title": "Garment pay floor +36%",
+      "deck": "Board sets it at 17,000 taka.",
+      "source": "https://apnews.com/article/537a1cb23611befc8532408e6b4b1a5d"
+    },
+    {
+      "label": "SOLOMON ISLANDS / SECURITY",
+      "icon": "islands",
+      "title": "Pact bars foreign bases",
+      "deck": "Security treaty with Australia.",
+      "source": "https://apnews.com/article/6eaee893cd625ad71bd34dbe887ac73a"
+    },
+    {
+      "label": "CARTAGENA / RESCUE",
+      "icon": "door",
+      "title": "All hostages freed",
+      "deck": "Colombia ends store siege.",
+      "source": "https://apnews.com/article/c6b9c0ca799ff611148fc87d4b323628"
+    },
+    {
+      "label": "GREAT BRITAIN / OFGEM",
+      "icon": "meter",
+      "title": "Energy cap rises 26%",
+      "deck": "Typical bill cap from January.",
+      "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/summary-of-changes-to-energy-price-cap-1-January-to-31-March-2027.pdf"
+    },
+    {
+      "label": "DR CONGO / HEALTH",
+      "icon": "health",
+      "title": "Ebola teams evacuate",
+      "deck": "Fighting disrupts the response.",
+      "source": "https://apnews.com/article/ff1890d63ca7f3c3a8beeb127727e5cd"
+    }
+  ],
+  "desks": [
+    [
+      {
+        "region": "NORTH AMERICA",
+        "stories": [
+          ["U.S. PCE inflation reaches 3.8%", "https://bea.gov/sites/default/files/2026-11/pi1026.pdf"],
+          ["U.S. Q3 growth revised to 4.3%", "https://www.bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf"],
+          ["FCC clears SpaceX satellite plan", "https://apnews.com/article/b9897fe06f851ffaf92fd304ae69075c"],
+          ["Canada responds to U.S. rebuke", "https://www.washingtonpost.com/world/2026/11/25/carney-trump-canada-pentagon-hegseth/8a3aaca4-e8f4-11f1-8db0-6f1e3c389e7c_story.html"]
+        ]
+      },
+      {
+        "region": "LATIN AMERICA",
+        "stories": [
+          ["Mexico protests extradition denial", "https://apnews.com/article/020d145fe0f34355a6b34cf5fe1fda5f"],
+          ["Paraná storms kill six in Brazil", "https://agenciabrasil.ebc.com.br/radioagencia-nacional/meio-ambiente/audio/2026-11/chuvas-no-parana-ja-registram-seis-mortos"],
+          ["Report: U.S. pauses Ecuador ops", "https://www.theatlantic.com/national-security/2026/11/ecuador-drug-cartel-raid-investigation/689558/"]
+        ]
+      },
+      {
+        "region": "WORLD & SPACE",
+        "stories": [
+          ["ESA’s Hera images DART crater", "https://www.dlr.de/en/latest/news/2026/asteroid-defence-hera-spacecraft-reaches-its-destination"],
+          ["UN opens anti-violence campaign", "https://www.ungeneva.org/en/meetings-events/events/observances-special-events/2026/11/orange-world-2026"],
+          ["Pope Leo laments COP31 deadlock", "https://apnews.com/article/b49de85de51e04cb2d6326e94da25e8b"],
+          ["Champions League: Lille 2–1 Bayern", "https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--champions-league-league-phase-fixtures-by-team/"]
+        ]
+      }
+    ],
+    [
+      {
+        "region": "EUROPE",
+        "stories": [
+          ["Poland floats border no-fly zone", "https://www.aol.com/articles/polish-defence-official-calls-regional-140054000.html"],
+          ["Merz warns of Russian threat", "https://uk.marketscreener.com/news/germany-s-merz-defends-aid-for-ukraine-says-russia-poses-growing-threat-to-europe-ce7851dbd08df722"],
+          ["Eurostar strike cancels trains", "https://apnews.com/article/2ff8838e93231546aa50f7e96c53f840"],
+          ["Greek strike disrupts transport", "https://live.euronext.com/en/financial-news/greeks-strike-over-wages-public-services"]
+        ]
+      },
+      {
+        "region": "AFRICA",
+        "stories": [
+          ["S. Africa voids Ramaphosa report", "https://apnews.com/article/d70ce10ee1099320fdb28a40c112d7b2"],
+          ["Libya’s LNA vows retaliation", "https://apnews.com/article/6995de4ee91278459742a359eeb7439e"],
+          ["Sudan monitors report 19 killed", "https://www.reuters.com/world/africa/drone-strikes-kill-19-civilians-southeastern-sudan-says-rights-group-2026-11-25/"],
+          ["S. Africa’s Biovac plans expansion", "https://apnews.com/article/03f068779922eb1108403baf9872ae78"]
+        ]
+      },
+      {
+        "region": "MIDDLE EAST",
+        "stories": [
+          ["Iran claims mines hit two tankers", "https://www.aa.com.tr/en/middle-east/iran-says-2-rogue-oil-tankers-hit-naval-mines-catch-fire-in-strait-of-hormuz/4136585"],
+          ["Houthis claim Ras Tanura strike", "https://www.al-monitor.com/originals/2026/11/yemens-houthis-say-they-attacked-saudi-arabias-ras-tanura-refinery"],
+          ["Judges query Netanyahu case", "https://www.al-monitor.com/originals/2026/11/israeli-judges-recommend-prosecutors-drop-one-bribery-case-against-netanyahu"]
+        ]
+      }
+    ],
+    [
+      {
+        "region": "EAST ASIA",
+        "stories": [
+          ["N. Korea expels Swiss diplomat", "https://apnews.com/article/a39dbc92d195e69443ce66913a3dff7e"],
+          ["Hong Kong discloses ticket breach", "https://www.info.gov.hk/gia/general/202611/25/P2026112500565.htm"],
+          ["Taiwan steps up local campaigning", "https://focustaiwan.tw/politics/"],
+          ["Japan’s Nikkei closes down 2.8%", "https://mobil.aa.com.tr/en/economy/asian-chip-stocks-plunge-as-nvidia-led-rally-fades/4136929"]
+        ]
+      },
+      {
+        "region": "SOUTH & SOUTHEAST ASIA",
+        "stories": [
+          ["Cambodia opens drills with China", "https://apnews.com/article/45c1eb364c82c346340916e6174ea8e3"],
+          ["Malaysia sues Google over YouTube", "https://www.bernama.com/en/news.php?id=2639231"],
+          ["Building collapses in Karachi", "https://www.dawn.com/news/2046989/at-least-3-killed-14-injured-after-under-construction-building-collapses-near-karachis-baloch-colony"],
+          ["India court voids Gandhi probe order", "https://www.barandbench.com/news/supreme-court-sets-aside-allahabad-hc-order-directing-cbi-ed-probe-into-rahul-gandhis-assets"]
+        ]
+      },
+      {
+        "region": "OCEANIA",
+        "stories": [
+          ["Australia’s inflation reaches 4.9%", "https://www.abs.gov.au/media-centre/media-releases/cpi-rose-49-year-october-2026"],
+          ["Australia apologises to LGBT veterans", "https://www.minister.defence.gov.au/transcripts/2026-11-26/television-interview-abc-news-breakfast"],
+          ["Australian Greens back trust tax", "https://www.abc.net.au/news/2026-11-25/federal-politics-live-blog-parliament-november-25/107422208"]
+        ]
+      }
+    ]
+  ]
+}
