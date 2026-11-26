@@ -4,8 +4,8 @@
       "label": "WASHINGTON / TRADE",
       "status": "PROPOSED",
       "number": "14 economies",
-      "title": "The U.S. tariff plan",
-      "deck": ["China, the EU and 12 others face", "proposed Section 301 duties."],
+      "title": "U.S. proposes tariffs",
+      "deck": ["The Section 301 plan covers", "China, the EU and 12 others."],
       "source": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
     },
     {
@@ -27,7 +27,7 @@
     }
   ],
   "timeline": [
-    ["00:18", "Shenzhou lifts off"],
+    ["00:18", "Shenzhou launch"],
     ["00:30", "Australia CPI"],
     ["03:56", "Shenzhou docks"],
     ["06:30", "Seoul closes"],
@@ -87,8 +87,8 @@
       "label": "GREAT BRITAIN / OFGEM",
       "icon": "meter",
       "title": "Energy cap rises 26%",
-      "deck": "Typical bill cap from January.",
-      "source": "https://www.ofgem.gov.uk/sites/default/files/2026-11/summary-of-changes-to-energy-price-cap-1-January-to-31-March-2027.pdf"
+      "deck": "January direct-debit benchmark.",
+      "source": "https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-january-and-31-march-2027"
     },
     {
       "label": "DR CONGO / HEALTH",
@@ -106,7 +106,7 @@
           ["U.S. PCE inflation reaches 3.8%", "https://bea.gov/sites/default/files/2026-11/pi1026.pdf"],
           ["U.S. Q3 growth revised to 4.3%", "https://www.bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf"],
           ["FCC clears SpaceX satellite plan", "https://apnews.com/article/b9897fe06f851ffaf92fd304ae69075c"],
-          ["Canada responds to U.S. rebuke", "https://www.washingtonpost.com/world/2026/11/25/carney-trump-canada-pentagon-hegseth/8a3aaca4-e8f4-11f1-8db0-6f1e3c389e7c_story.html"]
+          ["Carney answers Pentagon rebuke", "https://www.washingtonpost.com/world/2026/11/25/carney-trump-canada-pentagon-hegseth/8a3aaca4-e8f4-11f1-8db0-6f1e3c389e7c_story.html"]
         ]
       },
       {
@@ -114,16 +114,16 @@
         "stories": [
           ["Mexico protests extradition denial", "https://apnews.com/article/020d145fe0f34355a6b34cf5fe1fda5f"],
           ["Paraná storms kill six in Brazil", "https://agenciabrasil.ebc.com.br/radioagencia-nacional/meio-ambiente/audio/2026-11/chuvas-no-parana-ja-registram-seis-mortos"],
-          ["Report: U.S. pauses Ecuador ops", "https://www.theatlantic.com/national-security/2026/11/ecuador-drug-cartel-raid-investigation/689558/"]
+          ["U.S.–Ecuador ops pause disclosed", "https://www.theatlantic.com/national-security/2026/11/ecuador-drug-cartel-raid-investigation/689558/"]
         ]
       },
       {
         "region": "WORLD & SPACE",
         "stories": [
           ["ESA’s Hera images DART crater", "https://www.dlr.de/en/latest/news/2026/asteroid-defence-hera-spacecraft-reaches-its-destination"],
-          ["UN opens anti-violence campaign", "https://www.ungeneva.org/en/meetings-events/events/observances-special-events/2026/11/orange-world-2026"],
+          ["UN campaign targets gender violence", "https://www.ungeneva.org/en/meetings-events/events/observances-special-events/2026/11/orange-world-2026"],
           ["Pope Leo laments COP31 deadlock", "https://apnews.com/article/b49de85de51e04cb2d6326e94da25e8b"],
-          ["Champions League: Lille 2–1 Bayern", "https://www.uefa.com/uefachampionsleague/news/02a8-2176fa83582b-d99f0b27f405-1000--champions-league-league-phase-fixtures-by-team/"]
+          ["Champions League: Lille 2–1 Bayern", "https://www.uefa.com/uefachampionsleague/match/2049639--lille-vs-bayern-munchen/"]
         ]
       }
     ],
@@ -141,7 +141,7 @@
         "region": "AFRICA",
         "stories": [
           ["S. Africa voids Ramaphosa report", "https://apnews.com/article/d70ce10ee1099320fdb28a40c112d7b2"],
-          ["Libya’s LNA vows retaliation", "https://apnews.com/article/6995de4ee91278459742a359eeb7439e"],
+          ["Libyan force vows reply to Kyiv", "https://apnews.com/article/6995de4ee91278459742a359eeb7439e"],
           ["Sudan monitors report 19 killed", "https://www.reuters.com/world/africa/drone-strikes-kill-19-civilians-southeastern-sudan-says-rights-group-2026-11-25/"],
           ["S. Africa’s Biovac plans expansion", "https://apnews.com/article/03f068779922eb1108403baf9872ae78"]
         ]
@@ -161,7 +161,7 @@
         "stories": [
           ["N. Korea expels Swiss diplomat", "https://apnews.com/article/a39dbc92d195e69443ce66913a3dff7e"],
           ["Hong Kong discloses ticket breach", "https://www.info.gov.hk/gia/general/202611/25/P2026112500565.htm"],
-          ["Taiwan steps up local campaigning", "https://focustaiwan.tw/politics/"],
+          ["Taiwan local campaigning steps up", "https://focustaiwan.tw/politics/202611250023"],
           ["Japan’s Nikkei closes down 2.8%", "https://mobil.aa.com.tr/en/economy/asian-chip-stocks-plunge-as-nvidia-led-rally-fades/4136929"]
         ]
       },

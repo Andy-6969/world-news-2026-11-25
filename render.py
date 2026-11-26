@@ -68,7 +68,7 @@ def masthead():
 def leads():
     with Image.open(ROOT / "assets" / "lead-art.jpg") as sheet:
         panel = sheet.width // 3
-        crop_bias = (0.72, 0.49, 0.63)
+        crop_bias = (0.72, 0.49, 0.46)
         for index, story in enumerate(EDITION["leads"]):
             x = column(index)
             start = index * panel
